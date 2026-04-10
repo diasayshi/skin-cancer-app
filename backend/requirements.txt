@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-multipart  # For file uploads
+tensorflow
+numpy
+Pillow          # For image processing
+fastapi-cors      # To handle requests from our frontend
